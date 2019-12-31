@@ -1,0 +1,1 @@
+https://typescript-kr.github.io/pages/Basic%20Types.html
